@@ -1,0 +1,68 @@
+M3LM: 2026-04-16 06:52:45,703 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/google/gemma-4-e2b/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:45,737 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/google/gemma-4-E2B/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:45,742 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-E2B/9d53598892698e981fc42f78b0f8c005cecd63ca/config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-16 06:52:45,864 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/google/gemma-4-e2b/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:45,900 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/google/gemma-4-E2B/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:45,907 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-E2B/9d53598892698e981fc42f78b0f8c005cecd63ca/tokenizer_config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-16 06:52:45,937 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-e2b/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:45,970 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-E2B/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+M3LM: 2026-04-16 06:52:45,996 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-e2b/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:46,036 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-E2B/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+M3LM: 2026-04-16 06:52:48,042 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-e2b "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:48,069 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-E2B "HTTP/1.1 200 OK"
+M3LM: 2026-04-16 06:52:48,103 - tasks.s2tt.s2tt_data_model - INFO - Loading Frozen Phase 1 Speech Encoder...
+M3LM: 2026-04-16 06:52:48,134 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:48,139 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/w2v-bert-2.0/da985ba0987f70aaeb84a80f2851cfac8c697a7b/config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-16 06:52:48,171 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:48,177 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/w2v-bert-2.0/da985ba0987f70aaeb84a80f2851cfac8c697a7b/config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-16 06:52:48,209 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+M3LM: 2026-04-16 06:52:48,563 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+M3LM: 2026-04-16 06:52:50,106 - tasks.s2tt.s2tt_data_model - INFO - Loading Phase 3 Modality Aligner...
+M3LM: 2026-04-16 06:52:50,107 - TextDecoder.architecture - INFO - Loading Base LLM: google/gemma-4-e2b in bfloat16
+M3LM: 2026-04-16 06:52:50,138 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/google/gemma-4-e2b/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:50,167 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/google/gemma-4-E2B/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:50,173 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-E2B/9d53598892698e981fc42f78b0f8c005cecd63ca/config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-16 06:52:50,221 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/google/gemma-4-e2b/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:50,255 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/google/gemma-4-E2B/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:50,260 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-E2B/9d53598892698e981fc42f78b0f8c005cecd63ca/config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-16 06:52:50,998 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/google/gemma-4-e2b/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:51,029 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/google/gemma-4-E2B/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:51,035 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-E2B/9d53598892698e981fc42f78b0f8c005cecd63ca/generation_config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-16 06:52:51,036 - TextDecoder.architecture - INFO - Detected Gemma4ForConditionalGeneration. Using .model.language_model as text backbone.
+M3LM: 2026-04-16 06:52:51,036 - TextDecoder.architecture - INFO - Gemma-4 PLE active: True
+M3LM: 2026-04-16 06:52:51,038 - TextDecoder.architecture - INFO - google/gemma-4-e2b Base is fully frozen.
+M3LM: 2026-04-16 06:52:51,125 - TextDecoder.architecture - INFO - Final logit softcap: 30.0
+M3LM: 2026-04-16 06:52:52,143 - tasks.s2tt.s2tt_data_model - INFO - Injecting Fresh Task-Specific LoRA Adapters for S2TT...
+M3LM: 2026-04-16 06:52:52,641 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+M3LM: 2026-04-16 06:52:52,670 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:52,676 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/w2v-bert-2.0/da985ba0987f70aaeb84a80f2851cfac8c697a7b/preprocessor_config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-16 06:52:52,718 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+M3LM: 2026-04-16 06:52:52,749 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-16 06:52:52,755 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/w2v-bert-2.0/da985ba0987f70aaeb84a80f2851cfac8c697a7b/preprocessor_config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-16 06:52:52,945 - tasks.s2tt.s2tt_data_model - INFO - Loaded 36797 strictly filtered S2TT files for split: train
+M3LM: 2026-04-16 06:52:53,166 - tasks.s2tt.s2tt_data_model - INFO - Loaded 9198 strictly filtered S2TT files for split: val
+M3LM: 2026-04-16 08:11:55,777 - s2tt_trainer - INFO - Epoch 0 | Val Loss: 2.1918 | Proxy Teacher-Forced BLEU: 19.26
+M3LM: 2026-04-16 08:11:56,119 - s2tt_trainer - INFO - Saved S2TT LoRA Checkpoint: best_s2tt_lora
+M3LM: 2026-04-16 09:31:18,318 - s2tt_trainer - INFO - Epoch 1 | Val Loss: 1.1223 | Proxy Teacher-Forced BLEU: 52.80
+M3LM: 2026-04-16 09:31:18,824 - s2tt_trainer - INFO - Saved S2TT LoRA Checkpoint: best_s2tt_lora
+M3LM: 2026-04-16 10:50:46,602 - s2tt_trainer - INFO - Epoch 2 | Val Loss: 0.6027 | Proxy Teacher-Forced BLEU: 77.33
+M3LM: 2026-04-16 10:50:47,119 - s2tt_trainer - INFO - Saved S2TT LoRA Checkpoint: best_s2tt_lora
+M3LM: 2026-04-16 14:03:03,178 - s2tt_trainer - INFO - Epoch 3 | Val Loss: 0.4429 | Proxy Teacher-Forced BLEU: 85.83
+M3LM: 2026-04-16 14:03:03,706 - s2tt_trainer - INFO - Saved S2TT LoRA Checkpoint: best_s2tt_lora
+M3LM: 2026-04-16 15:22:24,571 - s2tt_trainer - INFO - Epoch 4 | Val Loss: 0.3853 | Proxy Teacher-Forced BLEU: 88.98
+M3LM: 2026-04-16 15:22:25,087 - s2tt_trainer - INFO - Saved S2TT LoRA Checkpoint: best_s2tt_lora
+M3LM: 2026-04-16 16:45:57,185 - s2tt_trainer - INFO - Epoch 5 | Val Loss: 0.3646 | Proxy Teacher-Forced BLEU: 90.01
+M3LM: 2026-04-16 16:45:57,856 - s2tt_trainer - INFO - Saved S2TT LoRA Checkpoint: best_s2tt_lora
+M3LM: 2026-04-16 18:06:29,099 - s2tt_trainer - INFO - Epoch 6 | Val Loss: 0.3502 | Proxy Teacher-Forced BLEU: 90.73
+M3LM: 2026-04-16 18:06:29,609 - s2tt_trainer - INFO - Saved S2TT LoRA Checkpoint: best_s2tt_lora
+M3LM: 2026-04-16 19:26:01,584 - s2tt_trainer - INFO - Epoch 7 | Val Loss: 0.3383 | Proxy Teacher-Forced BLEU: 91.13
+M3LM: 2026-04-16 19:26:02,103 - s2tt_trainer - INFO - Saved S2TT LoRA Checkpoint: best_s2tt_lora
+M3LM: 2026-04-16 20:45:37,771 - s2tt_trainer - INFO - Epoch 8 | Val Loss: 0.3365 | Proxy Teacher-Forced BLEU: 91.21
+M3LM: 2026-04-16 20:45:38,284 - s2tt_trainer - INFO - Saved S2TT LoRA Checkpoint: best_s2tt_lora
+M3LM: 2026-04-16 22:05:09,717 - s2tt_trainer - INFO - Epoch 9 | Val Loss: 0.3399 | Proxy Teacher-Forced BLEU: 91.27
+M3LM: 2026-04-16 22:05:10,310 - s2tt_trainer - INFO - Saved S2TT LoRA Checkpoint: best_s2tt_lora
+M3LM: 2026-04-16 23:24:49,039 - s2tt_trainer - INFO - Epoch 10 | Val Loss: 0.3436 | Proxy Teacher-Forced BLEU: 91.29
+M3LM: 2026-04-16 23:24:49,562 - s2tt_trainer - INFO - Saved S2TT LoRA Checkpoint: best_s2tt_lora
+M3LM: 2026-04-17 00:44:20,887 - s2tt_trainer - INFO - Epoch 11 | Val Loss: 0.3501 | Proxy Teacher-Forced BLEU: 91.27
+M3LM: 2026-04-17 00:44:21,230 - s2tt_trainer - INFO - Saved S2TT LoRA Checkpoint: s2tt_lora_ep11
+

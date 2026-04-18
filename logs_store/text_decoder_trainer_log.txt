@@ -1,0 +1,56 @@
+M3LM: 2026-04-14 14:39:04,415 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/google/gemma-4-e2b/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-14 14:39:24,848 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-e2b/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-14 14:39:25,217 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-E2B/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+M3LM: 2026-04-14 14:39:25,386 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-e2b/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-14 14:39:26,169 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-E2B/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+M3LM: 2026-04-14 14:39:28,193 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-e2b "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-14 14:39:28,391 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-E2B "HTTP/1.1 200 OK"
+M3LM: 2026-04-14 14:39:28,425 - TextDecoder.training - INFO - Loading Frozen Phase 1 Speech Encoder from checkpoints/speech_encoder_pretrained/checkpoint_epoch_17_loss_0.6818.pt
+M3LM: 2026-04-14 14:39:30,274 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-14 14:39:30,280 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/w2v-bert-2.0/da985ba0987f70aaeb84a80f2851cfac8c697a7b/config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-14 14:39:42,073 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+M3LM: 2026-04-14 14:39:43,631 - TextDecoder.training - INFO - Initializing Gemma Hub and Trainable Subsampler...
+M3LM: 2026-04-14 14:39:43,632 - TextDecoder.architecture - INFO - Loading Base LLM: google/gemma-4-e2b in bfloat16
+M3LM: 2026-04-14 14:39:45,420 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/google/gemma-4-e2b/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-14 14:39:57,137 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/google/gemma-4-e2b/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-14 14:40:07,149 - TextDecoder.architecture - INFO - Detected Gemma4ForConditionalGeneration. Using .model.language_model as text backbone.
+M3LM: 2026-04-14 14:40:07,149 - TextDecoder.architecture - INFO - Gemma-4 PLE active: True
+M3LM: 2026-04-14 14:40:07,152 - TextDecoder.architecture - INFO - google/gemma-4-e2b Base is fully frozen.
+M3LM: 2026-04-14 14:40:07,239 - TextDecoder.architecture - INFO - Final logit softcap: 30.0
+M3LM: 2026-04-14 14:40:40,597 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+M3LM: 2026-04-14 14:40:42,377 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-14 14:40:42,384 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/w2v-bert-2.0/da985ba0987f70aaeb84a80f2851cfac8c697a7b/preprocessor_config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-14 14:41:02,423 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/processor_config.json "HTTP/1.1 504 Gateway Time-out"
+M3LM: 2026-04-14 14:41:02,424 - huggingface_hub.utils._http - WARNING - HTTP Error 504 thrown while requesting HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/processor_config.json
+M3LM: 2026-04-14 14:41:02,424 - huggingface_hub.utils._http - WARNING - Retrying in 1s [Retry 1/5].
+M3LM: 2026-04-14 14:41:28,128 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+M3LM: 2026-04-14 14:41:38,330 - TextDecoder.data_model - INFO - Loaded 37383 strictly filtered ASR files for split: train
+M3LM: 2026-04-14 14:42:08,728 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+M3LM: 2026-04-14 14:42:20,444 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+M3LM: 2026-04-14 14:42:22,056 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-14 14:42:22,060 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/w2v-bert-2.0/da985ba0987f70aaeb84a80f2851cfac8c697a7b/preprocessor_config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-14 14:42:22,103 - TextDecoder.data_model - INFO - Loaded 9346 strictly filtered ASR files for split: val
+M3LM: 2026-04-14 16:27:35,023 - TextDecoder.training - INFO - Epoch 0 | Val Loss (ASR): 3.0188
+M3LM: 2026-04-14 16:27:35,228 - TextDecoder.training - INFO - Saved Checkpoint: best_aligner.pt
+M3LM: 2026-04-14 18:14:21,046 - TextDecoder.training - INFO - Epoch 1 | Val Loss (ASR): 2.9661
+M3LM: 2026-04-14 18:14:21,686 - TextDecoder.training - INFO - Saved Checkpoint: best_aligner.pt
+M3LM: 2026-04-14 20:02:27,470 - TextDecoder.training - INFO - Epoch 2 | Val Loss (ASR): 2.9500
+M3LM: 2026-04-14 20:02:28,103 - TextDecoder.training - INFO - Saved Checkpoint: best_aligner.pt
+M3LM: 2026-04-14 21:51:00,050 - TextDecoder.training - INFO - Epoch 3 | Val Loss (ASR): 2.9386
+M3LM: 2026-04-14 21:51:00,686 - TextDecoder.training - INFO - Saved Checkpoint: best_aligner.pt
+M3LM: 2026-04-14 23:32:24,584 - TextDecoder.training - INFO - Epoch 4 | Val Loss (ASR): 2.9216
+M3LM: 2026-04-14 23:32:25,217 - TextDecoder.training - INFO - Saved Checkpoint: best_aligner.pt
+M3LM: 2026-04-15 01:14:12,848 - TextDecoder.training - INFO - Epoch 5 | Val Loss (ASR): 2.9146
+M3LM: 2026-04-15 01:14:13,483 - TextDecoder.training - INFO - Saved Checkpoint: best_aligner.pt
+M3LM: 2026-04-15 03:04:56,522 - TextDecoder.training - INFO - Epoch 6 | Val Loss (ASR): 2.9011
+M3LM: 2026-04-15 03:04:57,158 - TextDecoder.training - INFO - Saved Checkpoint: best_aligner.pt
+M3LM: 2026-04-15 04:52:22,404 - TextDecoder.training - INFO - Epoch 7 | Val Loss (ASR): 2.8972
+M3LM: 2026-04-15 04:52:23,032 - TextDecoder.training - INFO - Saved Checkpoint: best_aligner.pt
+M3LM: 2026-04-15 06:37:44,350 - TextDecoder.training - INFO - Epoch 8 | Val Loss (ASR): 2.8876
+M3LM: 2026-04-15 06:37:44,985 - TextDecoder.training - INFO - Saved Checkpoint: best_aligner.pt
+M3LM: 2026-04-15 08:26:17,773 - TextDecoder.training - INFO - Epoch 9 | Val Loss (ASR): 2.8833
+M3LM: 2026-04-15 08:26:18,405 - TextDecoder.training - INFO - Saved Checkpoint: best_aligner.pt
+M3LM: 2026-04-15 10:15:34,598 - TextDecoder.training - INFO - Epoch 10 | Val Loss (ASR): 2.8802
+M3LM: 2026-04-15 10:15:35,234 - TextDecoder.training - INFO - Saved Checkpoint: best_aligner.pt
+M3LM: 2026-04-15 12:02:58,121 - TextDecoder.training - INFO - Epoch 11 | Val Loss (ASR): 2.8770
+M3LM: 2026-04-15 12:02:58,751 - TextDecoder.training - INFO - Saved Checkpoint: best_aligner.pt

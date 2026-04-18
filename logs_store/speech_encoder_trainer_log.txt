@@ -1,0 +1,59 @@
+M3LM: 2026-04-13 05:40:31,694 - utility - INFO - Building label mappings from manifests...
+M3LM: 2026-04-13 05:40:32,050 - utility - INFO - Found 194 Speakers, 3 Languages, 2 Genders.
+M3LM: 2026-04-13 05:40:32,050 - utility - INFO - TRAINING Started!
+M3LM: 2026-04-13 05:40:33,696 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+M3LM: 2026-04-13 05:40:33,786 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-13 05:40:33,791 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/w2v-bert-2.0/da985ba0987f70aaeb84a80f2851cfac8c697a7b/preprocessor_config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-13 05:40:33,892 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+M3LM: 2026-04-13 05:40:34,007 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-13 05:40:34,013 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/w2v-bert-2.0/da985ba0987f70aaeb84a80f2851cfac8c697a7b/preprocessor_config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-13 05:40:34,191 - SpeechEncoder.training - INFO - Loaded 37383 files for split: train
+M3LM: 2026-04-13 05:40:34,305 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+M3LM: 2026-04-13 05:40:34,400 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-13 05:40:34,406 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/w2v-bert-2.0/da985ba0987f70aaeb84a80f2851cfac8c697a7b/preprocessor_config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-13 05:40:34,500 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+M3LM: 2026-04-13 05:40:34,594 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-13 05:40:34,599 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/w2v-bert-2.0/da985ba0987f70aaeb84a80f2851cfac8c697a7b/preprocessor_config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-13 05:40:34,645 - SpeechEncoder.training - INFO - Loaded 9346 files for split: val
+M3LM: 2026-04-13 05:40:34,774 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+M3LM: 2026-04-13 05:40:34,779 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/w2v-bert-2.0/da985ba0987f70aaeb84a80f2851cfac8c697a7b/config.json "HTTP/1.1 200 OK"
+M3LM: 2026-04-13 05:40:34,873 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/facebook/w2v-bert-2.0/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+M3LM: 2026-04-13 05:40:35,465 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+M3LM: 2026-04-13 06:46:28,520 - SpeechEncoder.training - INFO - Epoch 0 | Train: 4.3105 | Val: 3.5373 | PPL: 1013.2
+M3LM: 2026-04-13 06:46:33,026 - SpeechEncoder.training - INFO - Saved Best Model: 3.5373
+M3LM: 2026-04-13 07:49:53,870 - SpeechEncoder.training - INFO - Epoch 1 | Train: 3.5027 | Val: 3.1147 | PPL: 907.1
+M3LM: 2026-04-13 07:50:32,309 - SpeechEncoder.training - INFO - Saved Best Model: 3.1147
+M3LM: 2026-04-13 08:57:49,652 - SpeechEncoder.training - INFO - Epoch 2 | Train: 3.1642 | Val: 2.6769 | PPL: 630.3
+M3LM: 2026-04-13 08:58:25,337 - SpeechEncoder.training - INFO - Saved Best Model: 2.6769
+M3LM: 2026-04-13 09:59:31,606 - SpeechEncoder.training - INFO - Epoch 3 | Train: 2.7161 | Val: 2.1918 | PPL: 111.7
+M3LM: 2026-04-13 10:00:08,144 - SpeechEncoder.training - INFO - Saved Best Model: 2.1918
+M3LM: 2026-04-13 11:08:13,070 - SpeechEncoder.training - INFO - Epoch 4 | Train: 2.2782 | Val: 1.7551 | PPL: 301.6
+M3LM: 2026-04-13 11:08:48,686 - SpeechEncoder.training - INFO - Saved Best Model: 1.7551
+M3LM: 2026-04-13 12:13:24,940 - SpeechEncoder.training - INFO - Epoch 5 | Train: 2.0210 | Val: 1.4652 | PPL: 294.7
+M3LM: 2026-04-13 12:14:00,345 - SpeechEncoder.training - INFO - Saved Best Model: 1.4652
+M3LM: 2026-04-13 13:19:20,429 - SpeechEncoder.training - INFO - Epoch 6 | Train: 1.7509 | Val: 1.2956 | PPL: 298.6
+M3LM: 2026-04-13 13:19:59,319 - SpeechEncoder.training - INFO - Saved Best Model: 1.2956
+M3LM: 2026-04-13 14:21:13,988 - SpeechEncoder.training - INFO - Epoch 7 | Train: 1.5956 | Val: 1.1915 | PPL: 287.0
+M3LM: 2026-04-13 14:21:49,489 - SpeechEncoder.training - INFO - Saved Best Model: 1.1915
+M3LM: 2026-04-13 15:24:01,668 - SpeechEncoder.training - INFO - Epoch 8 | Train: 1.4702 | Val: 1.1071 | PPL: 304.4
+M3LM: 2026-04-13 15:24:36,977 - SpeechEncoder.training - INFO - Saved Best Model: 1.1071
+M3LM: 2026-04-13 16:28:56,294 - SpeechEncoder.training - INFO - Epoch 9 | Train: 1.3601 | Val: 1.0647 | PPL: 306.0
+M3LM: 2026-04-13 16:29:31,756 - SpeechEncoder.training - INFO - Saved Best Model: 1.0647
+M3LM: 2026-04-13 17:37:04,275 - SpeechEncoder.training - INFO - Epoch 10 | Train: 1.2483 | Val: 0.9737 | PPL: 307.3
+M3LM: 2026-04-13 17:37:39,853 - SpeechEncoder.training - INFO - Saved Best Model: 0.9737
+M3LM: 2026-04-13 18:38:44,962 - SpeechEncoder.training - INFO - Epoch 11 | Train: 1.2599 | Val: 0.9619 | PPL: 297.0
+M3LM: 2026-04-13 18:39:20,676 - SpeechEncoder.training - INFO - Saved Best Model: 0.9619
+M3LM: 2026-04-13 19:44:28,320 - SpeechEncoder.training - INFO - Epoch 12 | Train: 1.1669 | Val: 0.9108 | PPL: 309.1
+M3LM: 2026-04-13 19:45:04,293 - SpeechEncoder.training - INFO - Saved Best Model: 0.9108
+M3LM: 2026-04-13 20:50:20,813 - SpeechEncoder.training - INFO - Epoch 13 | Train: 1.1137 | Val: 0.8591 | PPL: 312.0
+M3LM: 2026-04-13 20:50:56,058 - SpeechEncoder.training - INFO - Saved Best Model: 0.8591
+M3LM: 2026-04-13 21:56:17,446 - SpeechEncoder.training - INFO - Epoch 14 | Train: 1.0607 | Val: 0.8349 | PPL: 314.6
+M3LM: 2026-04-13 21:56:52,354 - SpeechEncoder.training - INFO - Saved Best Model: 0.8349
+M3LM: 2026-04-13 23:04:01,876 - SpeechEncoder.training - INFO - Epoch 15 | Train: 0.9944 | Val: 0.7704 | PPL: 317.8
+M3LM: 2026-04-13 23:04:37,964 - SpeechEncoder.training - INFO - Saved Best Model: 0.7704
+M3LM: 2026-04-14 00:07:00,286 - SpeechEncoder.training - INFO - Epoch 16 | Train: 1.0017 | Val: 0.7343 | PPL: 318.3
+M3LM: 2026-04-14 00:07:36,226 - SpeechEncoder.training - INFO - Saved Best Model: 0.7343
+M3LM: 2026-04-14 01:10:22,195 - SpeechEncoder.training - INFO - Epoch 17 | Train: 0.9537 | Val: 0.6818 | PPL: 320.9
+M3LM: 2026-04-14 01:10:58,944 - SpeechEncoder.training - INFO - Saved Best Model: 0.6818
+M3LM: 2026-04-14 02:18:33,316 - SpeechEncoder.training - INFO - Epoch 18 | Train: 0.8498 | Val: 0.6515 | PPL: 323.8
+M3LM: 2026-04-14 02:19:08,823 - SpeechEncoder.training - INFO - Saved Best Model: 0.6515
